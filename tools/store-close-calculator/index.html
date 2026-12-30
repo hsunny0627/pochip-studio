@@ -237,6 +237,14 @@ html[data-theme="dark"] .pro{background:linear-gradient(135deg,#1a2030 0%,#12151
   .print-only{display:block}
 }
 .print-only{display:none}
+/* guide links */
+.guide-grid{display:grid;grid-template-columns:1fr;gap:10px;margin-top:6px}
+@media (min-width:760px){.guide-grid{grid-template-columns:repeat(3,minmax(0,1fr))}}
+.guide-card{display:block;padding:14px 16px;border-radius:14px;background:var(--surface);border:1px solid var(--line);text-decoration:none;color:var(--ink);box-shadow:var(--shadow)}
+.guide-card:hover{border-color:var(--accent)}
+.guide-card .no{display:block;font-size:11.5px;font-weight:700;color:var(--accent);margin-bottom:3px}
+.guide-card strong{display:block;font-size:14px;line-height:1.45;letter-spacing:-.01em;font-weight:700}
+.guide-card span.d{display:block;font-size:12px;color:var(--mute);margin-top:4px}
 </style>
 </head>
 <body>
@@ -246,6 +254,7 @@ html[data-theme="dark"] .pro{background:linear-gradient(135deg,#1a2030 0%,#12151
   <div class="wrap head-row">
     <a class="brand" href="../" aria-label="Pochip Studio 홈으로">POCHIP STUDIO</a>
     <div class="head-actions">
+      <a class="head-link" href="guides/">가이드 3편</a>
       <a class="head-link" href="../#catalog">PDF 카탈로그</a>
       <button type="button" class="icon-btn" id="themeBtn" aria-label="화면 테마 바꾸기">테마: 자동</button>
     </div>
@@ -477,6 +486,19 @@ html[data-theme="dark"] .pro{background:linear-gradient(135deg,#1a2030 0%,#12151
     </div>
   </section>
 
+  <!-- 05b 가이드 3편 -->
+  <section class="wrap sec" id="guides" aria-labelledby="guides-title">
+    <div class="sec-head">
+      <h2 id="guides-title">폐업·양도 가이드 3편 (무료)</h2>
+      <p>계산기와 함께 보면 좋은 무료 가이드입니다. 각 글 하단에서 이 계산기로 다시 이어집니다.</p>
+    </div>
+    <div class="guide-grid">
+      <a class="guide-card" href="guides/closure-checklist-premium-tax/"><span class="no">가이드 1편 · 폐업·양도</span><strong>카페·식당 폐업·양도 전 체크리스트 &amp; 권리금 8.8% 원천징수 계산법</strong><span class="d">원천징수 표 · 권리금 회수기회 · 신고 기한</span></a>
+      <a class="guide-card" href="guides/demolition-support-hope-return/"><span class="no">가이드 2편 · 철거비 지원</span><strong>소상공인 철거비 지원(희망리턴패키지) 신청 전 꼭 챙길 정산 항목</strong><span class="d">한도 계산 예시 · 2027년 일정 · 제출 서류</span></a>
+      <a class="guide-card" href="guides/deposit-restoration-settlement/"><span class="no">가이드 3편 · 정산 표</span><strong>보증금 회수·원상복구·미지급금 정산 표 작성법</strong><span class="d">정산 표 3종 · 원상복구 범위 · 회수 순서</span></a>
+    </div>
+  </section>
+
   <!-- 06 출처 -->
   <section class="wrap sec" id="sources" aria-labelledby="src-title">
     <div class="sec-head">
@@ -509,7 +531,7 @@ html[data-theme="dark"] .pro{background:linear-gradient(135deg,#1a2030 0%,#12151
 <footer class="site-foot">
   <div class="wrap">
     <p class="foot-brand">POCHIP STUDIO</p>
-    <p>무료 한국 직장인·소상공인 웹툴 · <a href="../">Korea Pocket Sheet 홈</a> · <a href="https://sunnyhaze3.gumroad.com/" target="_blank" rel="noopener">Gumroad</a> · <a href="https://ko-fi.com/pochipstudio/shop" target="_blank" rel="noopener">Ko-fi</a></p>
+    <p>무료 한국 직장인·소상공인 웹툴 · <a href="guides/">가게 정리 가이드 3편</a> · <a href="../">Korea Pocket Sheet 홈</a> · <a href="https://sunnyhaze3.gumroad.com/" target="_blank" rel="noopener">Gumroad</a> · <a href="https://ko-fi.com/pochipstudio/shop" target="_blank" rel="noopener">Ko-fi</a></p>
     <p>© 2026 Pochip Studio. 이 페이지의 계산식·문구·디자인은 Pochip Studio가 직접 작성한 것입니다. 세율·요율은 공식 자료를 인용했습니다.</p>
   </div>
 </footer>
